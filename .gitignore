@@ -1,0 +1,21 @@
+# Carthage
+Carthage/
+Carthage/Build/
+
+# Build outputs
+dist/
+build-libssh2/
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.swp
+*.swo
+*~
+

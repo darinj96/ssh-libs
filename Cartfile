@@ -1,0 +1,6 @@
+# NMSSH - SSH library for iOS and macOS
+# Pin to a stable version or fork
+# Example: github "nmssh/NMSSH" "2.3.0"
+# Or use a fork: github "YOUR_USERNAME/NMSSH" "YOUR_BRANCH"
+github "nmssh/NMSSH" "2.3.0"
+
